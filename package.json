@@ -1,6 +1,6 @@
 {
   "name": "highcharts-react-official",
-  "version": "3.2.3",
+  "version": "3.2.4",
   "main": "./dist/highcharts-react.min.js",
   "types": "./dist/highcharts-react.min.d.ts",
   "license": "MIT",
